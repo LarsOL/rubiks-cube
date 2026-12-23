@@ -1,0 +1,927 @@
+{
+  "version": 1,
+  "id": "pretrained-efficientcube-resnet",
+  "name": "EfficientCube ResNet-Lite",
+  "source": "pretrained",
+  "description": "Self-supervised EfficientCube ResNet-MLP (Float16) paired with Batched Beam Search.",
+  "paradigm": "efficientcube",
+  "modelFamily": "resnet-mlp",
+  "encoding": "facelet-onehot",
+  "actionSpace": 12,
+  "quantization": "float16",
+  "paramCount": 105868,
+  "sizeBytes": 211832,
+  "maxDepthTrained": 5,
+  "rewardConfig": {
+    "presetId": "sparse-deepcubea",
+    "solvedBonus": 10,
+    "stepPenalty": 1,
+    "cubieDeltaWeight": 0,
+    "stageDeltaWeight": 0,
+    "stickerDeltaWeight": 0,
+    "rawStickerReward": 0,
+    "backtrackPenalty": 0,
+    "gamma": 0.99
+  },
+  "neuralConfig": {
+    "hiddenUnits": [
+      128
+    ],
+    "residualBlocks": 2,
+    "activation": "relu",
+    "useLayerNorm": true,
+    "dropout": 0,
+    "attentionDim": 32,
+    "attentionHeads": 2,
+    "learningRate": 0.004
+  },
+  "defaultSearch": {
+    "strategy": "beam",
+    "beamWidth": 96,
+    "astarWeight": 0.8,
+    "maxDepth": 14,
+    "maxNodes": 4000,
+    "maxTimeMs": 2500
+  },
+  "evalByDepth": [
+    {
+      "depth": 1,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 1
+    },
+    {
+      "depth": 2,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 2
+    },
+    {
+      "depth": 3,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 3
+    },
+    {
+      "depth": 4,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 4
+    },
+    {
+      "depth": 5,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 5
+    }
+  ],
+  "lossHistory": [
+    {
+      "step": 1,
+      "loss": 2.767,
+      "curriculumDepth": 2,
+      "stepsPerSec": 6.3,
+      "timestamp": 1797319305039
+    },
+    {
+      "step": 2,
+      "loss": 2.0785,
+      "curriculumDepth": 2,
+      "stepsPerSec": 9.3,
+      "timestamp": 1797319305095
+    },
+    {
+      "step": 3,
+      "loss": 1.522,
+      "curriculumDepth": 2,
+      "stepsPerSec": 10.8,
+      "timestamp": 1797319305157
+    },
+    {
+      "step": 4,
+      "loss": 1.061,
+      "curriculumDepth": 2,
+      "stepsPerSec": 11.8,
+      "timestamp": 1797319305221
+    },
+    {
+      "step": 5,
+      "loss": 0.7074,
+      "curriculumDepth": 2,
+      "stepsPerSec": 12,
+      "timestamp": 1797319305297
+    },
+    {
+      "step": 6,
+      "loss": 0.554,
+      "curriculumDepth": 2,
+      "stepsPerSec": 12.7,
+      "timestamp": 1797319305352
+    },
+    {
+      "step": 7,
+      "loss": 0.4122,
+      "curriculumDepth": 2,
+      "stepsPerSec": 13,
+      "timestamp": 1797319305418
+    },
+    {
+      "step": 8,
+      "loss": 0.3746,
+      "curriculumDepth": 2,
+      "stepsPerSec": 12.9,
+      "timestamp": 1797319305500
+    },
+    {
+      "step": 9,
+      "loss": 0.3618,
+      "curriculumDepth": 2,
+      "stepsPerSec": 12.9,
+      "timestamp": 1797319305577
+    },
+    {
+      "step": 10,
+      "loss": 0.23,
+      "curriculumDepth": 2,
+      "stepsPerSec": 13.3,
+      "timestamp": 1797319305635
+    },
+    {
+      "step": 11,
+      "loss": 0.2637,
+      "curriculumDepth": 2,
+      "stepsPerSec": 13.6,
+      "timestamp": 1797319305688
+    },
+    {
+      "step": 12,
+      "loss": 0.2152,
+      "curriculumDepth": 2,
+      "stepsPerSec": 13.9,
+      "timestamp": 1797319305743
+    },
+    {
+      "step": 13,
+      "loss": 0.2365,
+      "curriculumDepth": 2,
+      "stepsPerSec": 14,
+      "timestamp": 1797319305807
+    },
+    {
+      "step": 14,
+      "loss": 0.1958,
+      "curriculumDepth": 2,
+      "stepsPerSec": 14.2,
+      "timestamp": 1797319305866
+    },
+    {
+      "step": 15,
+      "loss": 0.2345,
+      "curriculumDepth": 2,
+      "stepsPerSec": 14.4,
+      "timestamp": 1797319305919
+    },
+    {
+      "step": 16,
+      "loss": 0.1406,
+      "curriculumDepth": 2,
+      "stepsPerSec": 14.6,
+      "timestamp": 1797319305973
+    },
+    {
+      "step": 17,
+      "loss": 0.2651,
+      "curriculumDepth": 2,
+      "stepsPerSec": 14.9,
+      "timestamp": 1797319306024
+    },
+    {
+      "step": 18,
+      "loss": 0.1997,
+      "curriculumDepth": 2,
+      "stepsPerSec": 15,
+      "timestamp": 1797319306079
+    },
+    {
+      "step": 19,
+      "loss": 0.1813,
+      "curriculumDepth": 2,
+      "stepsPerSec": 15.2,
+      "timestamp": 1797319306131
+    },
+    {
+      "step": 20,
+      "loss": 0.156,
+      "curriculumDepth": 2,
+      "stepsPerSec": 15.4,
+      "timestamp": 1797319306183
+    },
+    {
+      "step": 21,
+      "loss": 0.1222,
+      "curriculumDepth": 2,
+      "stepsPerSec": 15.5,
+      "timestamp": 1797319306239
+    },
+    {
+      "step": 22,
+      "loss": 0.163,
+      "curriculumDepth": 2,
+      "stepsPerSec": 15.6,
+      "timestamp": 1797319306290
+    },
+    {
+      "step": 23,
+      "loss": 0.177,
+      "curriculumDepth": 2,
+      "stepsPerSec": 15.7,
+      "timestamp": 1797319306345
+    },
+    {
+      "step": 24,
+      "loss": 0.2543,
+      "curriculumDepth": 2,
+      "stepsPerSec": 15.8,
+      "timestamp": 1797319306403
+    },
+    {
+      "step": 25,
+      "loss": 0.0957,
+      "curriculumDepth": 2,
+      "stepsPerSec": 15.9,
+      "timestamp": 1797319306456
+    },
+    {
+      "step": 26,
+      "loss": 0.0577,
+      "curriculumDepth": 2,
+      "stepsPerSec": 16,
+      "timestamp": 1797319306508
+    },
+    {
+      "step": 27,
+      "loss": 0.1971,
+      "curriculumDepth": 2,
+      "stepsPerSec": 16,
+      "timestamp": 1797319306567
+    },
+    {
+      "step": 28,
+      "loss": 0.1268,
+      "curriculumDepth": 2,
+      "stepsPerSec": 16.1,
+      "timestamp": 1797319306619
+    },
+    {
+      "step": 29,
+      "loss": 0.1183,
+      "curriculumDepth": 2,
+      "stepsPerSec": 16.2,
+      "timestamp": 1797319306670
+    },
+    {
+      "step": 30,
+      "loss": 0.1474,
+      "curriculumDepth": 2,
+      "stepsPerSec": 16.3,
+      "timestamp": 1797319306720
+    },
+    {
+      "step": 31,
+      "loss": 0.5201,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.2,
+      "timestamp": 1797319306795
+    },
+    {
+      "step": 32,
+      "loss": 0.5607,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.3,
+      "timestamp": 1797319306846
+    },
+    {
+      "step": 33,
+      "loss": 0.5882,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.4,
+      "timestamp": 1797319306897
+    },
+    {
+      "step": 34,
+      "loss": 0.4461,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.4,
+      "timestamp": 1797319306950
+    },
+    {
+      "step": 35,
+      "loss": 0.503,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.5,
+      "timestamp": 1797319307003
+    },
+    {
+      "step": 36,
+      "loss": 0.422,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.5,
+      "timestamp": 1797319307057
+    },
+    {
+      "step": 37,
+      "loss": 0.4776,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.6,
+      "timestamp": 1797319307109
+    },
+    {
+      "step": 38,
+      "loss": 0.41,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.7,
+      "timestamp": 1797319307161
+    },
+    {
+      "step": 39,
+      "loss": 0.4469,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.7,
+      "timestamp": 1797319307213
+    },
+    {
+      "step": 40,
+      "loss": 0.6072,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.8,
+      "timestamp": 1797319307264
+    },
+    {
+      "step": 41,
+      "loss": 0.4416,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.8,
+      "timestamp": 1797319307316
+    },
+    {
+      "step": 42,
+      "loss": 0.4668,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.9,
+      "timestamp": 1797319307367
+    },
+    {
+      "step": 43,
+      "loss": 0.3812,
+      "curriculumDepth": 3,
+      "stepsPerSec": 16.9,
+      "timestamp": 1797319307419
+    },
+    {
+      "step": 44,
+      "loss": 0.4111,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17,
+      "timestamp": 1797319307470
+    },
+    {
+      "step": 45,
+      "loss": 0.5347,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17,
+      "timestamp": 1797319307520
+    },
+    {
+      "step": 46,
+      "loss": 0.5471,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.1,
+      "timestamp": 1797319307570
+    },
+    {
+      "step": 47,
+      "loss": 0.2334,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.1,
+      "timestamp": 1797319307623
+    },
+    {
+      "step": 48,
+      "loss": 0.3839,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.2,
+      "timestamp": 1797319307676
+    },
+    {
+      "step": 49,
+      "loss": 0.4898,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.2,
+      "timestamp": 1797319307728
+    },
+    {
+      "step": 50,
+      "loss": 0.4447,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.3,
+      "timestamp": 1797319307779
+    },
+    {
+      "step": 51,
+      "loss": 0.341,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.3,
+      "timestamp": 1797319307831
+    },
+    {
+      "step": 52,
+      "loss": 0.3688,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.3,
+      "timestamp": 1797319307884
+    },
+    {
+      "step": 53,
+      "loss": 0.4289,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.3,
+      "timestamp": 1797319307938
+    },
+    {
+      "step": 54,
+      "loss": 0.2619,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319307992
+    },
+    {
+      "step": 55,
+      "loss": 0.4291,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308044
+    },
+    {
+      "step": 56,
+      "loss": 0.4359,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308097
+    },
+    {
+      "step": 57,
+      "loss": 0.3432,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308151
+    },
+    {
+      "step": 58,
+      "loss": 0.4132,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308211
+    },
+    {
+      "step": 59,
+      "loss": 0.316,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308264
+    },
+    {
+      "step": 60,
+      "loss": 0.2687,
+      "curriculumDepth": 3,
+      "stepsPerSec": 17.5,
+      "timestamp": 1797319308316
+    },
+    {
+      "step": 61,
+      "loss": 0.3845,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.3,
+      "timestamp": 1797319308406
+    },
+    {
+      "step": 62,
+      "loss": 0.613,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.3,
+      "timestamp": 1797319308462
+    },
+    {
+      "step": 63,
+      "loss": 0.6394,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.3,
+      "timestamp": 1797319308516
+    },
+    {
+      "step": 64,
+      "loss": 0.5687,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308567
+    },
+    {
+      "step": 65,
+      "loss": 0.4559,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308620
+    },
+    {
+      "step": 66,
+      "loss": 0.4421,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308671
+    },
+    {
+      "step": 67,
+      "loss": 0.4747,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.4,
+      "timestamp": 1797319308723
+    },
+    {
+      "step": 68,
+      "loss": 0.5708,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.5,
+      "timestamp": 1797319308775
+    },
+    {
+      "step": 69,
+      "loss": 0.5346,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.5,
+      "timestamp": 1797319308826
+    },
+    {
+      "step": 70,
+      "loss": 0.4502,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.5,
+      "timestamp": 1797319308877
+    },
+    {
+      "step": 71,
+      "loss": 0.5432,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.5,
+      "timestamp": 1797319308927
+    },
+    {
+      "step": 72,
+      "loss": 0.4917,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.6,
+      "timestamp": 1797319308981
+    },
+    {
+      "step": 73,
+      "loss": 0.4352,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.6,
+      "timestamp": 1797319309033
+    },
+    {
+      "step": 74,
+      "loss": 0.4139,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.6,
+      "timestamp": 1797319309083
+    },
+    {
+      "step": 75,
+      "loss": 0.5701,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.6,
+      "timestamp": 1797319309134
+    },
+    {
+      "step": 76,
+      "loss": 0.5302,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.6,
+      "timestamp": 1797319309187
+    },
+    {
+      "step": 77,
+      "loss": 0.4803,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319309241
+    },
+    {
+      "step": 78,
+      "loss": 0.5821,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319309294
+    },
+    {
+      "step": 79,
+      "loss": 0.536,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319309344
+    },
+    {
+      "step": 80,
+      "loss": 0.599,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319309395
+    },
+    {
+      "step": 81,
+      "loss": 0.6993,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319309447
+    },
+    {
+      "step": 82,
+      "loss": 0.534,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319309499
+    },
+    {
+      "step": 83,
+      "loss": 0.4769,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319309555
+    },
+    {
+      "step": 84,
+      "loss": 0.4031,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319309607
+    },
+    {
+      "step": 85,
+      "loss": 0.3726,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319309657
+    },
+    {
+      "step": 86,
+      "loss": 0.5046,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319309709
+    },
+    {
+      "step": 87,
+      "loss": 0.4517,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319309760
+    },
+    {
+      "step": 88,
+      "loss": 0.4921,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319309812
+    },
+    {
+      "step": 89,
+      "loss": 0.5009,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319309863
+    },
+    {
+      "step": 90,
+      "loss": 0.5385,
+      "curriculumDepth": 4,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319309915
+    },
+    {
+      "step": 91,
+      "loss": 0.7568,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310031
+    },
+    {
+      "step": 92,
+      "loss": 0.585,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310082
+    },
+    {
+      "step": 93,
+      "loss": 0.6964,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310137
+    },
+    {
+      "step": 94,
+      "loss": 0.6498,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310193
+    },
+    {
+      "step": 95,
+      "loss": 0.7416,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310249
+    },
+    {
+      "step": 96,
+      "loss": 0.7957,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310303
+    },
+    {
+      "step": 97,
+      "loss": 0.7546,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310357
+    },
+    {
+      "step": 98,
+      "loss": 0.6016,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310409
+    },
+    {
+      "step": 99,
+      "loss": 0.7474,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310462
+    },
+    {
+      "step": 100,
+      "loss": 0.5979,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.7,
+      "timestamp": 1797319310515
+    },
+    {
+      "step": 101,
+      "loss": 0.5388,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319310569
+    },
+    {
+      "step": 102,
+      "loss": 0.686,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319310621
+    },
+    {
+      "step": 103,
+      "loss": 0.5613,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319310672
+    },
+    {
+      "step": 104,
+      "loss": 0.7458,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319310723
+    },
+    {
+      "step": 105,
+      "loss": 0.5411,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319310774
+    },
+    {
+      "step": 106,
+      "loss": 0.58,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.8,
+      "timestamp": 1797319310825
+    },
+    {
+      "step": 107,
+      "loss": 0.6328,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319310875
+    },
+    {
+      "step": 108,
+      "loss": 0.4607,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319310926
+    },
+    {
+      "step": 109,
+      "loss": 0.7713,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319310977
+    },
+    {
+      "step": 110,
+      "loss": 0.8187,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319311028
+    },
+    {
+      "step": 111,
+      "loss": 0.6596,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319311079
+    },
+    {
+      "step": 112,
+      "loss": 0.622,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319311131
+    },
+    {
+      "step": 113,
+      "loss": 0.8232,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319311183
+    },
+    {
+      "step": 114,
+      "loss": 0.583,
+      "curriculumDepth": 5,
+      "stepsPerSec": 17.9,
+      "timestamp": 1797319311235
+    },
+    {
+      "step": 115,
+      "loss": 0.7488,
+      "curriculumDepth": 5,
+      "stepsPerSec": 18,
+      "timestamp": 1797319311287
+    },
+    {
+      "step": 116,
+      "loss": 0.6163,
+      "curriculumDepth": 5,
+      "stepsPerSec": 18,
+      "timestamp": 1797319311338
+    },
+    {
+      "step": 117,
+      "loss": 0.5829,
+      "curriculumDepth": 5,
+      "stepsPerSec": 18,
+      "timestamp": 1797319311389
+    },
+    {
+      "step": 118,
+      "loss": 0.5546,
+      "curriculumDepth": 5,
+      "stepsPerSec": 18,
+      "timestamp": 1797319311439
+    },
+    {
+      "step": 119,
+      "loss": 0.5634,
+      "curriculumDepth": 5,
+      "stepsPerSec": 18,
+      "timestamp": 1797319311490
+    },
+    {
+      "step": 120,
+      "loss": 0.4885,
+      "curriculumDepth": 5,
+      "stepsPerSec": 18,
+      "timestamp": 1797319311542
+    }
+  ],
+  "featureImportances": [],
+  "createdAt": 1797319311742
+}

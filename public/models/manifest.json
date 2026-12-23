@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "pretrained-efficientcube-resnet",
+      "name": "EfficientCube ResNet-Lite",
+      "description": "Self-supervised EfficientCube ResNet-MLP (Float16) paired with Batched Beam Search.",
+      "paradigm": "efficientcube",
+      "modelFamily": "resnet-mlp",
+      "badge": "NN · Beam",
+      "metaUrl": "./models/efficientcube-resnet-lite.json",
+      "weightsUrl": "./models/efficientcube-resnet-lite.bin",
+      "sizeKB": 207
+    },
+    {
+      "id": "pretrained-adi-gbdt",
+      "name": "GBDT Cost-to-Go (ADI)",
+      "description": "Gradient Boosted Decision Trees trained via DeepCubeA Autodidactic Value Iteration with Weighted A*.",
+      "paradigm": "adi",
+      "modelFamily": "gbdt",
+      "badge": "GBDT · A*",
+      "metaUrl": "./models/adi-gbdt-heuristic.json",
+      "weightsUrl": "./models/adi-gbdt-heuristic.bin",
+      "sizeKB": 20
+    },
+    {
+      "id": "pretrained-rf-policy",
+      "name": "Random Forest Policy (40 trees)",
+      "description": "40-tree TypedArray Random Forest policy trained on engineered cubie features + Beam Search.",
+      "paradigm": "efficientcube",
+      "modelFamily": "random-forest",
+      "badge": "RF · Beam",
+      "metaUrl": "./models/rf-policy-forest.json",
+      "weightsUrl": "./models/rf-policy-forest.bin",
+      "sizeKB": 217
+    },
+    {
+      "id": "pretrained-dqn-mlp",
+      "name": "Double DQN (Balanced PBRS)",
+      "description": "Double DQN MLP trained with Potential-Based Reward Shaping (Balanced PBRS) + Beam Search.",
+      "paradigm": "dqn",
+      "modelFamily": "mlp",
+      "badge": "DQN · RL",
+      "metaUrl": "./models/dqn-pbrs-mlp.json",
+      "weightsUrl": "./models/dqn-pbrs-mlp.bin",
+      "sizeKB": 26
+    }
+  ]
+}

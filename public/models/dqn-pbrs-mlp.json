@@ -1,0 +1,721 @@
+{
+  "version": 1,
+  "id": "pretrained-dqn-mlp",
+  "name": "Double DQN (Balanced PBRS)",
+  "source": "pretrained",
+  "description": "Double DQN MLP trained with Potential-Based Reward Shaping (Balanced PBRS) + Beam Search.",
+  "paradigm": "dqn",
+  "modelFamily": "mlp",
+  "encoding": "cubie-engineered",
+  "actionSpace": 12,
+  "quantization": "float16",
+  "paramCount": 13164,
+  "sizeBytes": 26376,
+  "maxDepthTrained": 4,
+  "rewardConfig": {
+    "presetId": "balanced-pbrs",
+    "solvedBonus": 10,
+    "stepPenalty": 0.12,
+    "cubieDeltaWeight": 1.8,
+    "stageDeltaWeight": 2.2,
+    "stickerDeltaWeight": 0.4,
+    "rawStickerReward": 0,
+    "backtrackPenalty": 0.25,
+    "gamma": 0.96
+  },
+  "neuralConfig": {
+    "hiddenUnits": [
+      96,
+      64
+    ],
+    "residualBlocks": 2,
+    "activation": "relu",
+    "useLayerNorm": true,
+    "dropout": 0,
+    "attentionDim": 32,
+    "attentionHeads": 2,
+    "learningRate": 0.003
+  },
+  "defaultSearch": {
+    "strategy": "beam",
+    "beamWidth": 64,
+    "astarWeight": 0.8,
+    "maxDepth": 10,
+    "maxNodes": 2500,
+    "maxTimeMs": 2000
+  },
+  "evalByDepth": [
+    {
+      "depth": 1,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 1
+    },
+    {
+      "depth": 2,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 2
+    },
+    {
+      "depth": 3,
+      "solvedCount": 7,
+      "totalCount": 8,
+      "solveRate": 0.875,
+      "avgMoves": 3
+    },
+    {
+      "depth": 4,
+      "solvedCount": 5,
+      "totalCount": 8,
+      "solveRate": 0.625,
+      "avgMoves": 4
+    }
+  ],
+  "lossHistory": [
+    {
+      "step": 1,
+      "loss": 0.8681,
+      "avgReward": -0.492,
+      "curriculumDepth": 2,
+      "stepsPerSec": 12.7,
+      "timestamp": 1797319319117
+    },
+    {
+      "step": 2,
+      "loss": 0.7662,
+      "avgReward": -0.64,
+      "curriculumDepth": 2,
+      "stepsPerSec": 20.7,
+      "timestamp": 1797319319135
+    },
+    {
+      "step": 3,
+      "loss": 0.6571,
+      "avgReward": 0.059,
+      "curriculumDepth": 2,
+      "stepsPerSec": 26.6,
+      "timestamp": 1797319319151
+    },
+    {
+      "step": 4,
+      "loss": 0.4206,
+      "avgReward": -0.56,
+      "curriculumDepth": 2,
+      "stepsPerSec": 31,
+      "timestamp": 1797319319167
+    },
+    {
+      "step": 5,
+      "loss": 0.2659,
+      "avgReward": -0.545,
+      "curriculumDepth": 2,
+      "stepsPerSec": 35,
+      "timestamp": 1797319319181
+    },
+    {
+      "step": 6,
+      "loss": 0.5789,
+      "avgReward": 0.105,
+      "curriculumDepth": 2,
+      "stepsPerSec": 37.8,
+      "timestamp": 1797319319197
+    },
+    {
+      "step": 7,
+      "loss": 0.6262,
+      "avgReward": -0.443,
+      "curriculumDepth": 2,
+      "stepsPerSec": 40.5,
+      "timestamp": 1797319319211
+    },
+    {
+      "step": 8,
+      "loss": 0.3852,
+      "avgReward": 0.818,
+      "curriculumDepth": 2,
+      "stepsPerSec": 42.4,
+      "timestamp": 1797319319227
+    },
+    {
+      "step": 9,
+      "loss": 0.5986,
+      "avgReward": 0.13,
+      "curriculumDepth": 2,
+      "stepsPerSec": 44.3,
+      "timestamp": 1797319319242
+    },
+    {
+      "step": 10,
+      "loss": 0.8571,
+      "avgReward": -0.421,
+      "curriculumDepth": 2,
+      "stepsPerSec": 46,
+      "timestamp": 1797319319255
+    },
+    {
+      "step": 11,
+      "loss": 0.4299,
+      "avgReward": -0.488,
+      "curriculumDepth": 2,
+      "stepsPerSec": 47.8,
+      "timestamp": 1797319319269
+    },
+    {
+      "step": 12,
+      "loss": 0.6187,
+      "avgReward": 0.001,
+      "curriculumDepth": 2,
+      "stepsPerSec": 49.2,
+      "timestamp": 1797319319282
+    },
+    {
+      "step": 13,
+      "loss": 0.2715,
+      "avgReward": -0.027,
+      "curriculumDepth": 2,
+      "stepsPerSec": 50.5,
+      "timestamp": 1797319319296
+    },
+    {
+      "step": 14,
+      "loss": 0.329,
+      "avgReward": -0.526,
+      "curriculumDepth": 2,
+      "stepsPerSec": 51.4,
+      "timestamp": 1797319319310
+    },
+    {
+      "step": 15,
+      "loss": 0.5525,
+      "avgReward": -0.42,
+      "curriculumDepth": 2,
+      "stepsPerSec": 52.7,
+      "timestamp": 1797319319323
+    },
+    {
+      "step": 16,
+      "loss": 0.3174,
+      "avgReward": -0.124,
+      "curriculumDepth": 2,
+      "stepsPerSec": 54,
+      "timestamp": 1797319319335
+    },
+    {
+      "step": 17,
+      "loss": 0.2728,
+      "avgReward": -0.501,
+      "curriculumDepth": 2,
+      "stepsPerSec": 55.1,
+      "timestamp": 1797319319347
+    },
+    {
+      "step": 18,
+      "loss": 0.4827,
+      "avgReward": -0.529,
+      "curriculumDepth": 2,
+      "stepsPerSec": 56,
+      "timestamp": 1797319319359
+    },
+    {
+      "step": 19,
+      "loss": 0.3192,
+      "avgReward": -0.459,
+      "curriculumDepth": 2,
+      "stepsPerSec": 57.1,
+      "timestamp": 1797319319371
+    },
+    {
+      "step": 20,
+      "loss": 0.3307,
+      "avgReward": -0.412,
+      "curriculumDepth": 2,
+      "stepsPerSec": 57.8,
+      "timestamp": 1797319319384
+    },
+    {
+      "step": 21,
+      "loss": 0.3547,
+      "avgReward": -0.239,
+      "curriculumDepth": 3,
+      "stepsPerSec": 57.1,
+      "timestamp": 1797319319406
+    },
+    {
+      "step": 22,
+      "loss": 0.3939,
+      "avgReward": -0.419,
+      "curriculumDepth": 3,
+      "stepsPerSec": 57.8,
+      "timestamp": 1797319319419
+    },
+    {
+      "step": 23,
+      "loss": 0.164,
+      "avgReward": 0.029,
+      "curriculumDepth": 3,
+      "stepsPerSec": 58.8,
+      "timestamp": 1797319319430
+    },
+    {
+      "step": 24,
+      "loss": 0.2963,
+      "avgReward": -0.414,
+      "curriculumDepth": 3,
+      "stepsPerSec": 59.2,
+      "timestamp": 1797319319444
+    },
+    {
+      "step": 25,
+      "loss": 0.1596,
+      "avgReward": -0.27,
+      "curriculumDepth": 3,
+      "stepsPerSec": 59.7,
+      "timestamp": 1797319319457
+    },
+    {
+      "step": 26,
+      "loss": 0.4182,
+      "avgReward": -0.31,
+      "curriculumDepth": 3,
+      "stepsPerSec": 60.2,
+      "timestamp": 1797319319470
+    },
+    {
+      "step": 27,
+      "loss": 0.1462,
+      "avgReward": 0.09,
+      "curriculumDepth": 3,
+      "stepsPerSec": 60.8,
+      "timestamp": 1797319319483
+    },
+    {
+      "step": 28,
+      "loss": 0.1813,
+      "avgReward": -0.252,
+      "curriculumDepth": 3,
+      "stepsPerSec": 61.1,
+      "timestamp": 1797319319497
+    },
+    {
+      "step": 29,
+      "loss": 0.1451,
+      "avgReward": 0.695,
+      "curriculumDepth": 3,
+      "stepsPerSec": 61.6,
+      "timestamp": 1797319319509
+    },
+    {
+      "step": 30,
+      "loss": 0.2685,
+      "avgReward": 0.141,
+      "curriculumDepth": 3,
+      "stepsPerSec": 62.2,
+      "timestamp": 1797319319520
+    },
+    {
+      "step": 31,
+      "loss": 0.1141,
+      "avgReward": -0.389,
+      "curriculumDepth": 3,
+      "stepsPerSec": 62.7,
+      "timestamp": 1797319319533
+    },
+    {
+      "step": 32,
+      "loss": 0.1251,
+      "avgReward": 0.186,
+      "curriculumDepth": 3,
+      "stepsPerSec": 63.3,
+      "timestamp": 1797319319544
+    },
+    {
+      "step": 33,
+      "loss": 0.282,
+      "avgReward": 0.173,
+      "curriculumDepth": 3,
+      "stepsPerSec": 63.3,
+      "timestamp": 1797319319559
+    },
+    {
+      "step": 34,
+      "loss": 0.3786,
+      "avgReward": 0.133,
+      "curriculumDepth": 3,
+      "stepsPerSec": 63.7,
+      "timestamp": 1797319319572
+    },
+    {
+      "step": 35,
+      "loss": 0.4363,
+      "avgReward": -0.178,
+      "curriculumDepth": 3,
+      "stepsPerSec": 64.1,
+      "timestamp": 1797319319584
+    },
+    {
+      "step": 36,
+      "loss": 0.2427,
+      "avgReward": -0.381,
+      "curriculumDepth": 3,
+      "stepsPerSec": 64.2,
+      "timestamp": 1797319319599
+    },
+    {
+      "step": 37,
+      "loss": 0.5059,
+      "avgReward": -0.34,
+      "curriculumDepth": 3,
+      "stepsPerSec": 64.5,
+      "timestamp": 1797319319612
+    },
+    {
+      "step": 38,
+      "loss": 0.2762,
+      "avgReward": 0.897,
+      "curriculumDepth": 3,
+      "stepsPerSec": 65,
+      "timestamp": 1797319319623
+    },
+    {
+      "step": 39,
+      "loss": 0.3735,
+      "avgReward": 0.792,
+      "curriculumDepth": 3,
+      "stepsPerSec": 65.2,
+      "timestamp": 1797319319636
+    },
+    {
+      "step": 40,
+      "loss": 0.2464,
+      "avgReward": 0.717,
+      "curriculumDepth": 3,
+      "stepsPerSec": 65.5,
+      "timestamp": 1797319319649
+    },
+    {
+      "step": 41,
+      "loss": 0.2466,
+      "avgReward": 0.245,
+      "curriculumDepth": 4,
+      "stepsPerSec": 63.7,
+      "timestamp": 1797319319682
+    },
+    {
+      "step": 42,
+      "loss": 0.0828,
+      "avgReward": 0.122,
+      "curriculumDepth": 4,
+      "stepsPerSec": 63.9,
+      "timestamp": 1797319319696
+    },
+    {
+      "step": 43,
+      "loss": 0.25,
+      "avgReward": 0.93,
+      "curriculumDepth": 4,
+      "stepsPerSec": 64.3,
+      "timestamp": 1797319319707
+    },
+    {
+      "step": 44,
+      "loss": 0.0887,
+      "avgReward": -0.249,
+      "curriculumDepth": 4,
+      "stepsPerSec": 64.7,
+      "timestamp": 1797319319718
+    },
+    {
+      "step": 45,
+      "loss": 0.2292,
+      "avgReward": 0.268,
+      "curriculumDepth": 4,
+      "stepsPerSec": 65,
+      "timestamp": 1797319319731
+    },
+    {
+      "step": 46,
+      "loss": 0.5171,
+      "avgReward": 0.639,
+      "curriculumDepth": 4,
+      "stepsPerSec": 65.4,
+      "timestamp": 1797319319742
+    },
+    {
+      "step": 47,
+      "loss": 0.3868,
+      "avgReward": -0.293,
+      "curriculumDepth": 4,
+      "stepsPerSec": 65.3,
+      "timestamp": 1797319319758
+    },
+    {
+      "step": 48,
+      "loss": 0.3854,
+      "avgReward": -0.291,
+      "curriculumDepth": 4,
+      "stepsPerSec": 65.5,
+      "timestamp": 1797319319771
+    },
+    {
+      "step": 49,
+      "loss": 0.2457,
+      "avgReward": 0.658,
+      "curriculumDepth": 4,
+      "stepsPerSec": 65.7,
+      "timestamp": 1797319319784
+    },
+    {
+      "step": 50,
+      "loss": 0.3982,
+      "avgReward": 0.671,
+      "curriculumDepth": 4,
+      "stepsPerSec": 66.1,
+      "timestamp": 1797319319795
+    },
+    {
+      "step": 51,
+      "loss": 0.4321,
+      "avgReward": 1.178,
+      "curriculumDepth": 4,
+      "stepsPerSec": 66.4,
+      "timestamp": 1797319319807
+    },
+    {
+      "step": 52,
+      "loss": 0.2584,
+      "avgReward": -0.224,
+      "curriculumDepth": 4,
+      "stepsPerSec": 66.6,
+      "timestamp": 1797319319819
+    },
+    {
+      "step": 53,
+      "loss": 0.5082,
+      "avgReward": 0.704,
+      "curriculumDepth": 4,
+      "stepsPerSec": 66.9,
+      "timestamp": 1797319319830
+    },
+    {
+      "step": 54,
+      "loss": 0.248,
+      "avgReward": 1.215,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.3,
+      "timestamp": 1797319319841
+    },
+    {
+      "step": 55,
+      "loss": 0.2198,
+      "avgReward": 1.211,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.5,
+      "timestamp": 1797319319853
+    },
+    {
+      "step": 56,
+      "loss": 0.1935,
+      "avgReward": 0.302,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.8,
+      "timestamp": 1797319319865
+    },
+    {
+      "step": 57,
+      "loss": 0.2391,
+      "avgReward": -0.27,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.9,
+      "timestamp": 1797319319878
+    },
+    {
+      "step": 58,
+      "loss": 0.3841,
+      "avgReward": 0.488,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68,
+      "timestamp": 1797319319892
+    },
+    {
+      "step": 59,
+      "loss": 0.4846,
+      "avgReward": 0.635,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68.2,
+      "timestamp": 1797319319904
+    },
+    {
+      "step": 60,
+      "loss": 0.0832,
+      "avgReward": 0.233,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68.3,
+      "timestamp": 1797319319916
+    },
+    {
+      "step": 61,
+      "loss": 0.5079,
+      "avgReward": -0.149,
+      "curriculumDepth": 4,
+      "stepsPerSec": 66.3,
+      "timestamp": 1797319319958
+    },
+    {
+      "step": 62,
+      "loss": 0.0875,
+      "avgReward": 0.293,
+      "curriculumDepth": 4,
+      "stepsPerSec": 66.4,
+      "timestamp": 1797319319971
+    },
+    {
+      "step": 63,
+      "loss": 0.3896,
+      "avgReward": -0.192,
+      "curriculumDepth": 4,
+      "stepsPerSec": 66.7,
+      "timestamp": 1797319319983
+    },
+    {
+      "step": 64,
+      "loss": 0.5252,
+      "avgReward": 0.208,
+      "curriculumDepth": 4,
+      "stepsPerSec": 66.9,
+      "timestamp": 1797319319995
+    },
+    {
+      "step": 65,
+      "loss": 0.238,
+      "avgReward": 0.191,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.2,
+      "timestamp": 1797319320006
+    },
+    {
+      "step": 66,
+      "loss": 0.3747,
+      "avgReward": 0.181,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.3,
+      "timestamp": 1797319320019
+    },
+    {
+      "step": 67,
+      "loss": 0.5316,
+      "avgReward": 0.163,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.5,
+      "timestamp": 1797319320031
+    },
+    {
+      "step": 68,
+      "loss": 0.6537,
+      "avgReward": 1.491,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.6,
+      "timestamp": 1797319320044
+    },
+    {
+      "step": 69,
+      "loss": 0.1988,
+      "avgReward": 2.702,
+      "curriculumDepth": 4,
+      "stepsPerSec": 67.8,
+      "timestamp": 1797319320055
+    },
+    {
+      "step": 70,
+      "loss": 0.2172,
+      "avgReward": 1.281,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68,
+      "timestamp": 1797319320068
+    },
+    {
+      "step": 71,
+      "loss": 0.3614,
+      "avgReward": -0.12,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68.2,
+      "timestamp": 1797319320080
+    },
+    {
+      "step": 72,
+      "loss": 0.3504,
+      "avgReward": 0.617,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68.2,
+      "timestamp": 1797319320093
+    },
+    {
+      "step": 73,
+      "loss": 0.2149,
+      "avgReward": 0.537,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68.5,
+      "timestamp": 1797319320104
+    },
+    {
+      "step": 74,
+      "loss": 0.4708,
+      "avgReward": 0.999,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68.6,
+      "timestamp": 1797319320117
+    },
+    {
+      "step": 75,
+      "loss": 0.4576,
+      "avgReward": 1.847,
+      "curriculumDepth": 4,
+      "stepsPerSec": 68.8,
+      "timestamp": 1797319320128
+    },
+    {
+      "step": 76,
+      "loss": 0.6194,
+      "avgReward": 2.239,
+      "curriculumDepth": 4,
+      "stepsPerSec": 69,
+      "timestamp": 1797319320140
+    },
+    {
+      "step": 77,
+      "loss": 0.2022,
+      "avgReward": 1.204,
+      "curriculumDepth": 4,
+      "stepsPerSec": 69.2,
+      "timestamp": 1797319320151
+    },
+    {
+      "step": 78,
+      "loss": 0.6384,
+      "avgReward": 1.096,
+      "curriculumDepth": 4,
+      "stepsPerSec": 69.3,
+      "timestamp": 1797319320164
+    },
+    {
+      "step": 79,
+      "loss": 0.0659,
+      "avgReward": 0.787,
+      "curriculumDepth": 4,
+      "stepsPerSec": 69.4,
+      "timestamp": 1797319320177
+    },
+    {
+      "step": 80,
+      "loss": 0.3454,
+      "avgReward": 0.828,
+      "curriculumDepth": 4,
+      "stepsPerSec": 69.3,
+      "timestamp": 1797319320192
+    }
+  ],
+  "featureImportances": [],
+  "createdAt": 1797319320250
+}

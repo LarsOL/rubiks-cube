@@ -1,0 +1,528 @@
+{
+  "version": 1,
+  "id": "pretrained-adi-gbdt",
+  "name": "GBDT Cost-to-Go (ADI)",
+  "source": "pretrained",
+  "description": "Gradient Boosted Decision Trees trained via DeepCubeA Autodidactic Value Iteration with Weighted A*.",
+  "paradigm": "adi",
+  "modelFamily": "gbdt",
+  "encoding": "cubie-engineered",
+  "actionSpace": 12,
+  "quantization": "typed-tree",
+  "paramCount": 1128,
+  "sizeBytes": 20804,
+  "maxDepthTrained": 5,
+  "rewardConfig": {
+    "presetId": "sparse-deepcubea",
+    "solvedBonus": 10,
+    "stepPenalty": 1,
+    "cubieDeltaWeight": 0,
+    "stageDeltaWeight": 0,
+    "stickerDeltaWeight": 0,
+    "rawStickerReward": 0,
+    "backtrackPenalty": 0,
+    "gamma": 0.99
+  },
+  "treeConfig": {
+    "numTrees": 48,
+    "maxDepth": 5,
+    "minSamplesSplit": 6,
+    "maxFeaturesRatio": 0.55,
+    "learningRate": 0.14,
+    "l2Reg": 0.01
+  },
+  "defaultSearch": {
+    "strategy": "weighted-astar",
+    "beamWidth": 64,
+    "astarWeight": 0.85,
+    "maxDepth": 12,
+    "maxNodes": 3000,
+    "maxTimeMs": 2500
+  },
+  "evalByDepth": [
+    {
+      "depth": 1,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 1
+    },
+    {
+      "depth": 2,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 2
+    },
+    {
+      "depth": 3,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 3
+    },
+    {
+      "depth": 4,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 4
+    },
+    {
+      "depth": 5,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 5
+    }
+  ],
+  "lossHistory": [
+    {
+      "step": 1,
+      "loss": 0.1849,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 233.1,
+      "timestamp": 1797290779215
+    },
+    {
+      "step": 2,
+      "loss": 0.1368,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 264.5,
+      "timestamp": 1797290779218
+    },
+    {
+      "step": 3,
+      "loss": 0.1011,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 292.7,
+      "timestamp": 1797290779220
+    },
+    {
+      "step": 4,
+      "loss": 0.187,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 306.1,
+      "timestamp": 1797290779223
+    },
+    {
+      "step": 5,
+      "loss": 0.121,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 320.3,
+      "timestamp": 1797290779226
+    },
+    {
+      "step": 6,
+      "loss": 0.0778,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 343.8,
+      "timestamp": 1797290779228
+    },
+    {
+      "step": 7,
+      "loss": 0.0497,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 364.4,
+      "timestamp": 1797290779229
+    },
+    {
+      "step": 8,
+      "loss": 0.0316,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 381.7,
+      "timestamp": 1797290779231
+    },
+    {
+      "step": 9,
+      "loss": 0.0199,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 394.9,
+      "timestamp": 1797290779233
+    },
+    {
+      "step": 10,
+      "loss": 0.0125,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 406.9,
+      "timestamp": 1797290779235
+    },
+    {
+      "step": 11,
+      "loss": 0.0079,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 420.1,
+      "timestamp": 1797290779236
+    },
+    {
+      "step": 12,
+      "loss": 0.005,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 431.7,
+      "timestamp": 1797290779238
+    },
+    {
+      "step": 13,
+      "loss": 0.0032,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 441.4,
+      "timestamp": 1797290779240
+    },
+    {
+      "step": 14,
+      "loss": 0.0021,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 449.6,
+      "timestamp": 1797290779241
+    },
+    {
+      "step": 15,
+      "loss": 0.0014,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 456.6,
+      "timestamp": 1797290779243
+    },
+    {
+      "step": 16,
+      "loss": 0.001,
+      "avgReward": 4,
+      "curriculumDepth": 2,
+      "stepsPerSec": 460.3,
+      "timestamp": 1797290779245
+    },
+    {
+      "step": 17,
+      "loss": 0.1924,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 426.9,
+      "timestamp": 1797290779250
+    },
+    {
+      "step": 18,
+      "loss": 0.1676,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 424.7,
+      "timestamp": 1797290779253
+    },
+    {
+      "step": 19,
+      "loss": 0.1182,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 421.8,
+      "timestamp": 1797290779255
+    },
+    {
+      "step": 20,
+      "loss": 0.0973,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 419.5,
+      "timestamp": 1797290779258
+    },
+    {
+      "step": 21,
+      "loss": 0.0795,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 415.3,
+      "timestamp": 1797290779261
+    },
+    {
+      "step": 22,
+      "loss": 0.058,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 412.6,
+      "timestamp": 1797290779264
+    },
+    {
+      "step": 23,
+      "loss": 0.0486,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 409.7,
+      "timestamp": 1797290779266
+    },
+    {
+      "step": 24,
+      "loss": 0.044,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 405.8,
+      "timestamp": 1797290779269
+    },
+    {
+      "step": 25,
+      "loss": 0.0318,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 401.7,
+      "timestamp": 1797290779272
+    },
+    {
+      "step": 26,
+      "loss": 0.0355,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 397,
+      "timestamp": 1797290779276
+    },
+    {
+      "step": 27,
+      "loss": 0.0276,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 393.3,
+      "timestamp": 1797290779279
+    },
+    {
+      "step": 28,
+      "loss": 0.0337,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 389.8,
+      "timestamp": 1797290779282
+    },
+    {
+      "step": 29,
+      "loss": 0.0297,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 386.4,
+      "timestamp": 1797290779285
+    },
+    {
+      "step": 30,
+      "loss": 0.0245,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 381.5,
+      "timestamp": 1797290779289
+    },
+    {
+      "step": 31,
+      "loss": 0.0296,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 378.4,
+      "timestamp": 1797290779292
+    },
+    {
+      "step": 32,
+      "loss": 0.0201,
+      "avgReward": 2.375,
+      "curriculumDepth": 3,
+      "stepsPerSec": 374.9,
+      "timestamp": 1797290779296
+    },
+    {
+      "step": 33,
+      "loss": 0.1169,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 344.8,
+      "timestamp": 1797290779306
+    },
+    {
+      "step": 34,
+      "loss": 0.0886,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 342.3,
+      "timestamp": 1797290779310
+    },
+    {
+      "step": 35,
+      "loss": 0.0861,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 339.4,
+      "timestamp": 1797290779313
+    },
+    {
+      "step": 36,
+      "loss": 0.0779,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 336.3,
+      "timestamp": 1797290779317
+    },
+    {
+      "step": 37,
+      "loss": 0.0792,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 332.7,
+      "timestamp": 1797290779321
+    },
+    {
+      "step": 38,
+      "loss": 0.0732,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 329.9,
+      "timestamp": 1797290779325
+    },
+    {
+      "step": 39,
+      "loss": 0.0493,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 327,
+      "timestamp": 1797290779330
+    },
+    {
+      "step": 40,
+      "loss": 0.0509,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 324.4,
+      "timestamp": 1797290779334
+    },
+    {
+      "step": 41,
+      "loss": 0.0574,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 321.4,
+      "timestamp": 1797290779338
+    },
+    {
+      "step": 42,
+      "loss": 0.0621,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 318.3,
+      "timestamp": 1797290779342
+    },
+    {
+      "step": 43,
+      "loss": 0.0436,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 315.4,
+      "timestamp": 1797290779347
+    },
+    {
+      "step": 44,
+      "loss": 0.0595,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 312.3,
+      "timestamp": 1797290779351
+    },
+    {
+      "step": 45,
+      "loss": 0.0442,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 309.1,
+      "timestamp": 1797290779356
+    },
+    {
+      "step": 46,
+      "loss": 0.0528,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 305.8,
+      "timestamp": 1797290779361
+    },
+    {
+      "step": 47,
+      "loss": 0.0601,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 302,
+      "timestamp": 1797290779366
+    },
+    {
+      "step": 48,
+      "loss": 0.0474,
+      "avgReward": 1.5,
+      "curriculumDepth": 4,
+      "stepsPerSec": 298.3,
+      "timestamp": 1797290779371
+    }
+  ],
+  "featureImportances": [
+    {
+      "featureIndex": 47,
+      "name": "Overall Solved Ratio",
+      "importance": 0.6054132491804906
+    },
+    {
+      "featureIndex": 4,
+      "name": "Face L Match %",
+      "importance": 0.057239451765465944
+    },
+    {
+      "featureIndex": 2,
+      "name": "Face F Match %",
+      "importance": 0.05242891537727621
+    },
+    {
+      "featureIndex": 3,
+      "name": "Face D Match %",
+      "importance": 0.029260574577458554
+    },
+    {
+      "featureIndex": 5,
+      "name": "Face B Match %",
+      "importance": 0.022138327064623466
+    },
+    {
+      "featureIndex": 1,
+      "name": "Face R Match %",
+      "importance": 0.02207584507253968
+    },
+    {
+      "featureIndex": 43,
+      "name": "Stage: Bottom Layer",
+      "importance": 0.019554521381340385
+    },
+    {
+      "featureIndex": 42,
+      "name": "Stage: Bottom Cross",
+      "importance": 0.018710712486186443
+    },
+    {
+      "featureIndex": 0,
+      "name": "Face U Match %",
+      "importance": 0.01518793900392629
+    },
+    {
+      "featureIndex": 44,
+      "name": "Stage: Middle Layer",
+      "importance": 0.014862117610456645
+    },
+    {
+      "featureIndex": 46,
+      "name": "Stage: Top Face (OLL)",
+      "importance": 0.013685485355378496
+    },
+    {
+      "featureIndex": 32,
+      "name": "F2L Slot BL",
+      "importance": 0.009612349417337018
+    }
+  ],
+  "createdAt": 1797290779389
+}

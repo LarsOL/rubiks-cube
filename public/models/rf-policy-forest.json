@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "id": "pretrained-rf-policy",
+  "name": "Random Forest Policy (40 trees)",
+  "source": "pretrained",
+  "description": "40-tree TypedArray Random Forest policy trained on engineered cubie features + Beam Search.",
+  "paradigm": "efficientcube",
+  "modelFamily": "random-forest",
+  "encoding": "cubie-engineered",
+  "actionSpace": 12,
+  "quantization": "typed-tree",
+  "paramCount": 3574,
+  "sizeBytes": 222008,
+  "maxDepthTrained": 4,
+  "rewardConfig": {
+    "presetId": "balanced-pbrs",
+    "solvedBonus": 10,
+    "stepPenalty": 0.12,
+    "cubieDeltaWeight": 1.8,
+    "stageDeltaWeight": 2.2,
+    "stickerDeltaWeight": 0.4,
+    "rawStickerReward": 0,
+    "backtrackPenalty": 0.25,
+    "gamma": 0.96
+  },
+  "treeConfig": {
+    "numTrees": 40,
+    "maxDepth": 10,
+    "minSamplesSplit": 5,
+    "maxFeaturesRatio": 0.35,
+    "learningRate": 0.12,
+    "l2Reg": 0.01
+  },
+  "defaultSearch": {
+    "strategy": "beam",
+    "beamWidth": 64,
+    "astarWeight": 0.8,
+    "maxDepth": 12,
+    "maxNodes": 3000,
+    "maxTimeMs": 2500
+  },
+  "evalByDepth": [
+    {
+      "depth": 1,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 1
+    },
+    {
+      "depth": 2,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 2
+    },
+    {
+      "depth": 3,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 3
+    },
+    {
+      "depth": 4,
+      "solvedCount": 8,
+      "totalCount": 8,
+      "solveRate": 1,
+      "avgMoves": 4
+    }
+  ],
+  "lossHistory": [
+    {
+      "step": 1,
+      "loss": 1.1717,
+      "curriculumDepth": 2,
+      "stepsPerSec": 305.2,
+      "timestamp": 1797290779393
+    },
+    {
+      "step": 2,
+      "loss": 0.7127,
+      "curriculumDepth": 2,
+      "stepsPerSec": 411,
+      "timestamp": 1797290779394
+    },
+    {
+      "step": 3,
+      "loss": 0.7525,
+      "curriculumDepth": 2,
+      "stepsPerSec": 483.1,
+      "timestamp": 1797290779396
+    },
+    {
+      "step": 4,
+      "loss": 0.7016,
+      "curriculumDepth": 2,
+      "stepsPerSec": 527.6,
+      "timestamp": 1797290779397
+    },
+    {
+      "step": 5,
+      "loss": 0.6783,
+      "curriculumDepth": 2,
+      "stepsPerSec": 567.6,
+      "timestamp": 1797290779398
+    },
+    {
+      "step": 6,
+      "loss": 0.717,
+      "curriculumDepth": 2,
+      "stepsPerSec": 597.3,
+      "timestamp": 1797290779399
+    },
+    {
+      "step": 7,
+      "loss": 0.747,
+      "curriculumDepth": 2,
+      "stepsPerSec": 616.2,
+      "timestamp": 1797290779401
+    },
+    {
+      "step": 8,
+      "loss": 0.7156,
+      "curriculumDepth": 2,
+      "stepsPerSec": 633.4,
+      "timestamp": 1797290779402
+    },
+    {
+      "step": 9,
+      "loss": 0.7237,
+      "curriculumDepth": 2,
+      "stepsPerSec": 674.3,
+      "timestamp": 1797290779403
+    },
+    {
+      "step": 10,
+      "loss": 0.6949,
+      "curriculumDepth": 2,
+      "stepsPerSec": 710.8,
+      "timestamp": 1797290779403
+    },
+    {
+      "step": 11,
+      "loss": 0.7142,
+      "curriculumDepth": 2,
+      "stepsPerSec": 744.3,
+      "timestamp": 1797290779404
+    },
+    {
+      "step": 12,
+      "loss": 0.6838,
+      "curriculumDepth": 2,
+      "stepsPerSec": 771.7,
+      "timestamp": 1797290779405
+    },
+    {
+      "step": 13,
+      "loss": 0.7317,
+      "curriculumDepth": 2,
+      "stepsPerSec": 782,
+      "timestamp": 1797290779406
+    },
+    {
+      "step": 14,
+      "loss": 0.777,
+      "curriculumDepth": 2,
+      "stepsPerSec": 806.3,
+      "timestamp": 1797290779407
+    },
+    {
+      "step": 15,
+      "loss": 0.7477,
+      "curriculumDepth": 2,
+      "stepsPerSec": 827.8,
+      "timestamp": 1797290779407
+    },
+    {
+      "step": 16,
+      "loss": 0.7356,
+      "curriculumDepth": 2,
+      "stepsPerSec": 845.7,
+      "timestamp": 1797290779408
+    },
+    {
+      "step": 17,
+      "loss": 0.7307,
+      "curriculumDepth": 2,
+      "stepsPerSec": 856.7,
+      "timestamp": 1797290779409
+    },
+    {
+      "step": 18,
+      "loss": 0.714,
+      "curriculumDepth": 2,
+      "stepsPerSec": 868.7,
+      "timestamp": 1797290779410
+    },
+    {
+      "step": 19,
+      "loss": 0.7244,
+      "curriculumDepth": 2,
+      "stepsPerSec": 881.9,
+      "timestamp": 1797290779411
+    },
+    {
+      "step": 20,
+      "loss": 0.7569,
+      "curriculumDepth": 2,
+      "stepsPerSec": 896.2,
+      "timestamp": 1797290779412
+    },
+    {
+      "step": 21,
+      "loss": 0.9795,
+      "curriculumDepth": 3,
+      "stepsPerSec": 829.6,
+      "timestamp": 1797290779415
+    },
+    {
+      "step": 22,
+      "loss": 0.9655,
+      "curriculumDepth": 3,
+      "stepsPerSec": 828.2,
+      "timestamp": 1797290779416
+    },
+    {
+      "step": 23,
+      "loss": 0.9816,
+      "curriculumDepth": 3,
+      "stepsPerSec": 828.7,
+      "timestamp": 1797290779417
+    },
+    {
+      "step": 24,
+      "loss": 0.9741,
+      "curriculumDepth": 3,
+      "stepsPerSec": 828.9,
+      "timestamp": 1797290779418
+    },
+    {
+      "step": 25,
+      "loss": 0.9954,
+      "curriculumDepth": 3,
+      "stepsPerSec": 829.3,
+      "timestamp": 1797290779419
+    },
+    {
+      "step": 26,
+      "loss": 0.9682,
+      "curriculumDepth": 3,
+      "stepsPerSec": 829.4,
+      "timestamp": 1797290779421
+    },
+    {
+      "step": 27,
+      "loss": 0.9543,
+      "curriculumDepth": 3,
+      "stepsPerSec": 829.4,
+      "timestamp": 1797290779422
+    },
+    {
+      "step": 28,
+      "loss": 0.9806,
+      "curriculumDepth": 3,
+      "stepsPerSec": 829.3,
+      "timestamp": 1797290779423
+    },
+    {
+      "step": 29,
+      "loss": 0.9329,
+      "curriculumDepth": 3,
+      "stepsPerSec": 827.7,
+      "timestamp": 1797290779424
+    },
+    {
+      "step": 30,
+      "loss": 0.977,
+      "curriculumDepth": 3,
+      "stepsPerSec": 826.3,
+      "timestamp": 1797290779426
+    },
+    {
+      "step": 31,
+      "loss": 0.9829,
+      "curriculumDepth": 3,
+      "stepsPerSec": 823.8,
+      "timestamp": 1797290779427
+    },
+    {
+      "step": 32,
+      "loss": 0.9965,
+      "curriculumDepth": 3,
+      "stepsPerSec": 822,
+      "timestamp": 1797290779428
+    },
+    {
+      "step": 33,
+      "loss": 0.9749,
+      "curriculumDepth": 3,
+      "stepsPerSec": 819.2,
+      "timestamp": 1797290779430
+    },
+    {
+      "step": 34,
+      "loss": 1.0011,
+      "curriculumDepth": 3,
+      "stepsPerSec": 817,
+      "timestamp": 1797290779431
+    },
+    {
+      "step": 35,
+      "loss": 1.0046,
+      "curriculumDepth": 3,
+      "stepsPerSec": 813.6,
+      "timestamp": 1797290779432
+    },
+    {
+      "step": 36,
+      "loss": 0.9781,
+      "curriculumDepth": 3,
+      "stepsPerSec": 809.9,
+      "timestamp": 1797290779434
+    },
+    {
+      "step": 37,
+      "loss": 0.9735,
+      "curriculumDepth": 3,
+      "stepsPerSec": 806.2,
+      "timestamp": 1797290779435
+    },
+    {
+      "step": 38,
+      "loss": 0.9323,
+      "curriculumDepth": 3,
+      "stepsPerSec": 801.7,
+      "timestamp": 1797290779437
+    },
+    {
+      "step": 39,
+      "loss": 1.0079,
+      "curriculumDepth": 3,
+      "stepsPerSec": 792.9,
+      "timestamp": 1797290779439
+    },
+    {
+      "step": 40,
+      "loss": 0.9876,
+      "curriculumDepth": 3,
+      "stepsPerSec": 789.1,
+      "timestamp": 1797290779440
+    }
+  ],
+  "featureImportances": [
+    {
+      "featureIndex": 55,
+      "name": "Bar R-Bottom",
+      "importance": 0.056194069290758514
+    },
+    {
+      "featureIndex": 59,
+      "name": "Bar B-Top",
+      "importance": 0.03269155078177824
+    },
+    {
+      "featureIndex": 31,
+      "name": "F2L Slot RB",
+      "importance": 0.030068339578352924
+    },
+    {
+      "featureIndex": 53,
+      "name": "Bar F-Bottom",
+      "importance": 0.02975203084962999
+    },
+    {
+      "featureIndex": 57,
+      "name": "Bar D-Back",
+      "importance": 0.02939482472282969
+    },
+    {
+      "featureIndex": 51,
+      "name": "Bar U-Front-R",
+      "importance": 0.027666730396663484
+    },
+    {
+      "featureIndex": 48,
+      "name": "Bar U-Back-L",
+      "importance": 0.027222728745350155
+    },
+    {
+      "featureIndex": 17,
+      "name": "Edge UL",
+      "importance": 0.026627160198089583
+    },
+    {
+      "featureIndex": 36,
+      "name": "Top Edge UB Orient",
+      "importance": 0.02642122465027606
+    },
+    {
+      "featureIndex": 54,
+      "name": "Bar R-Top",
+      "importance": 0.026319899472820027
+    },
+    {
+      "featureIndex": 56,
+      "name": "Bar D-Front",
+      "importance": 0.026178636703090386
+    },
+    {
+      "featureIndex": 42,
+      "name": "Stage: Bottom Cross",
+      "importance": 0.024537370130548693
+    }
+  ],
+  "createdAt": 1797290779449
+}
